@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "club-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "club-web", "run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "club-web-real",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "club-web", "run", "dev:real"],
+      "port": 5173
+    }
+  ]
+}
